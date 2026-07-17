@@ -1,4 +1,4 @@
-URL_SERVICE = "https://003c51b0-4e11-4716-a7cc-d58035494e52.serverhub.praktikum-services.ru"
+URL_SERVICE = " https://6119d62f-5555-4456-8c31-a24bf1bb32d5.serverhub.praktikum-services.ru"
 
 CREATE_ORDER_PATH = "/api/v1/orders"
 GET_ORDER_BY_TRACK_PATH = "/api/v1/orders/track"
